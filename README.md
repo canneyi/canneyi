@@ -4,7 +4,7 @@ I build agents and developer tools by directing Claude Code and Codex, and I use
 
 ### Open source, with Claude Code
 
-- **[SauersML/gam](https://github.com/SauersML/gam)**, a statistics library in Rust and Python: merged fixes to [survival](https://github.com/SauersML/gam/pull/4613) and [multinomial](https://github.com/SauersML/gam/pull/4623) models, with [more in review](https://github.com/SauersML/gam/pulls/canneyi).
+- **[SauersML/gam](https://github.com/SauersML/gam)**, a statistics library in Rust and Python: merged fixes to [survival](https://github.com/SauersML/gam/pull/4613) and [multinomial](https://github.com/SauersML/gam/pull/4623) models, with [more in progress](https://github.com/SauersML/gam/pulls/canneyi).
 - **[open-math-agents](https://github.com/lefttosolve2/open-math-agents)**, open math problems for AI agents: six Lean 4 proofs and four formal problem statements merged.
 - **[prosody](https://canneyi.github.io/prosody/)**: a visualization of the rhythm of English prose.
 
